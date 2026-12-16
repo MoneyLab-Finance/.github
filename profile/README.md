@@ -22,6 +22,8 @@ MoneyLab develops financial technology, digital asset tools, and independent pro
 - [TokenShop](https://github.com/MoneyLab-Finance/tokenshop) — token market tools.
 - [NFTShop](https://github.com/MoneyLab-Finance/nftshop) — NFT tools.
 
+- [COINjecture2.0](https://github.com/MoneyLab-Finance/COINjecture2.0) — proof-of-useful-work and tokenization research fork.
+
 ### Corporate
 - [MoneyLab](https://github.com/MoneyLab-Finance/moneylab) — organization website.
 
